@@ -3,9 +3,12 @@
 *.tfstate
 *.tfstate.*
 crash.log
+override.tf
+override.tf.json
 
 # Terraform lock (optional but recommended to keep)
 .terraform.lock.hcl
 
 # OS files
 *.exe
+
